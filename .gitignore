@@ -7,6 +7,9 @@ bin/
 # files received by the client
 downloads/
 
+# docs
+docs/
+
 # editor and OS files
 .idea/
 .vscode/
