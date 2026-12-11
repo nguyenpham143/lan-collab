@@ -7,8 +7,8 @@ bin/
 # files received by the client
 downloads/
 
-# docs
-docs/
+# specs
+docs/specs/
 
 # editor and OS files
 .idea/
